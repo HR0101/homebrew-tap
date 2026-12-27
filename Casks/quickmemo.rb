@@ -1,6 +1,6 @@
 cask "quickmemo" do
-  version "0.5.1"
-  sha256 "1d245ff99c478bd04e7d863c25966bb0a680d79dd01c473f9e2f296517c26ba2"
+  version "0.5.2"
+  sha256 "d3a26ce398755e8d7eb4b182e5f3807b1ee5f64e620a77f29587c3f06244ba2f"
 
   url "https://github.com/HR0101/QuickMemo/releases/download/v#{version}/QuickMemo-v#{version}-macos-universal.zip"
   name "QuickMemo"
