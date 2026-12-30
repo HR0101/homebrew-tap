@@ -1,6 +1,6 @@
 cask "quickmemo" do
-  version "0.12.0"
-  sha256 "fab1ecaac07cf895dfa3ee1a2924ff1f941818f338d6827ef05e7a6e0614d8ba"
+  version "0.13.0"
+  sha256 "be2607c79020a1950b70391459b4e23f48f8f247f3b1b8a20c2953683787470c"
 
   url "https://github.com/HR0101/QuickMemo/releases/download/v#{version}/QuickMemo-v#{version}-macos-universal.zip"
   name "QuickMemo"
@@ -13,6 +13,11 @@ cask "quickmemo" do
   binary "QuickMemo-v#{version}-macos-universal/bin/quick-memo"
   binary "QuickMemo-v#{version}-macos-universal/bin/quick-memo", target: "memo"
   binary "QuickMemo-v#{version}-macos-universal/bin/quick-memo", target: "m"
+  bash_completion "QuickMemo-v#{version}-macos-universal/completions/quick-memo.bash"
+  fish_completion "QuickMemo-v#{version}-macos-universal/completions/quick-memo.fish"
+  fish_completion "QuickMemo-v#{version}-macos-universal/completions/quick-memo.fish", target: "memo"
+  fish_completion "QuickMemo-v#{version}-macos-universal/completions/quick-memo.fish", target: "m"
+  zsh_completion "QuickMemo-v#{version}-macos-universal/completions/_quick-memo"
 
   uninstall quit: "io.github.hr0101.quickmemo"
 
