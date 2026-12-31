@@ -4,8 +4,8 @@
 class Attendance < Formula
   desc "University attendance confirmation and registration CLI/TUI for macOS"
   homepage "https://github.com/HR0101/AttendanceSystem"
-  url "https://github.com/HR0101/AttendanceSystem/archive/refs/tags/v0.3.3.tar.gz"
-  sha256 "0d2d279869b422536163ebbcc0377645ed7217a724947a8496c6b6eb631f14b7"
+  url "https://github.com/HR0101/AttendanceSystem/archive/refs/tags/v0.4.0.tar.gz"
+  sha256 "8382b6d7dccdf55cdec0beb71e666658a88e4d01b4e72d7233357bd214052979"
   license "MIT"
   head "https://github.com/HR0101/AttendanceSystem.git", branch: "main"
 
